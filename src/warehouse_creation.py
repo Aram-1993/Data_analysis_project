@@ -51,7 +51,3 @@ def create_warehouse(connection):
             schema='ev_project')
 
     metadata.create_all(connection)
-
-
-if __name__ == '__main__':
-        print("VIGEEEEEEEN")
